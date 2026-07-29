@@ -8,128 +8,116 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=2000&color=FFFFFF&center=true&width=900&height=60&lines=Hi+there!+I'm+Krishna+Verma;Full+Stack+Developer+%26+AI+Engineer;B.Tech+ECE+@+MNNIT+Prayagraj" alt="Typing SVG" />
 </p>
 
-<!-- Wave separator -->
+<!-- Top summary section -->
 <div align="center">
-  <svg viewBox="0 0 1440 100" width="100%" height="80" preserveAspectRatio="none" style="background:linear-gradient(135deg,#071229,#0b1220); display:block; margin-bottom:-6px;">
-    <path d="M0,32L48,58.7C96,85,192,139,288,138.7C384,139,480,85,576,74.7C672,64,768,96,864,112C960,128,1056,128,1152,106.7C1248,85,1344,43,1392,21.3L1440,0L1440,100L0,100Z" fill="#071229"></path>
-  </svg>
-</div>
-
-<!-- Top summary card -->
-<div align="center">
-  <table cellpadding="8" cellspacing="0" style="background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01)); border-radius:12px; padding:12px;">
+  <table border="0">
     <tr>
-      <td valign="middle" align="left" style="min-width:420px">
-        <h1 style="margin:0; color:#ffffff">Krishna Verma <span style="color:#60a5fa">•</span></h1>
-        <p style="margin:6px 0 0 0; color:#9ca3af">
-          B.Tech (ECE) @ MNNIT Prayagraj • Full Stack Developer & AI Engineer • CGPA: 8.25 • Expected 2027
+      <td valign="top" width="50%">
+        <h1>Krishna Verma <span>•</span></h1>
+        <p>
+          <strong>B.Tech (ECE) @ MNNIT Prayagraj</strong><br/>
+          Full Stack Developer & AI Engineer • CGPA: 8.25 • Expected 2027
         </p>
-        <p style="margin:8px 0 0 0; color:#cbd5e1">
+        <p>
           Passionate about scalable web systems, LLM agents, RAG pipelines, backend engineering, and competitive programming.
         </p>
-        <p style="margin-top:10px">
-          <a href="#" style="text-decoration:none"><img src="https://img.shields.io/badge/📬-Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-          &nbsp;
-          <a href="#" style="text-decoration:none"><img src="https://img.shields.io/badge/🔗-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-          &nbsp;
-          <a href="#" style="text-decoration:none"><img src="https://img.shields.io/badge/🐙-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-          &nbsp;
-          <a href="#" style="text-decoration:none"><img src="https://img.shields.io/badge/🧠-LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+        <p>
+          <a href="#"><img src="https://img.shields.io/badge/📬-Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+          <a href="#"><img src="https://img.shields.io/badge/🔗-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+          <a href="#"><img src="https://img.shields.io/badge/🐙-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+          <a href="#"><img src="https://img.shields.io/badge/🧠-LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
         </p>
       </td>
-
-      <td valign="middle" align="center">
-        <!-- Profile & quick stats -->
-        <img src="https://github-readme-stats.vercel.app/api?username=krishnaverma06&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" style="border-radius:10px; box-shadow: 0 6px 18px rgba(2,6,23,0.6)"/>
-        <br/>
-        <img src="https://github-profile-trophy.vercel.app/?username=krishnaverma06&theme=onedark&row=1&column=4&margin-w=10" alt="Trophies" style="margin-top:8px; border-radius:8px"/>
+      <td valign="top" align="center" width="50%">
+        <img src="https://github-readme-stats.vercel.app/api?username=krishnaverma06&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" width="100%"/>
+        <br/><br/>
+        <img src="https://github-profile-trophy.vercel.app/?username=krishnaverma06&theme=onedark&row=1&column=4" alt="Trophies" width="100%"/>
       </td>
     </tr>
   </table>
 </div>
 
-<!-- Quick links -->
-<p align="center" style="margin-top:12px">
+<!-- Quick navigation -->
+<p align="center">
   <a href="#about-me"><img src="https://img.shields.io/badge/About-Me-111827?style=for-the-badge&logo=readthedocs&logoColor=white" alt="About" /></a>
   <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech-Stack-0ea5a6?style=for-the-badge&logo=devicon&logoColor=white" alt="Tech"/></a>
   <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-⭐-111827?style=for-the-badge" alt="Projects"/></a>
-  <a href="#achievements"><img src="https://img.shields.io/badge/Achievements-🏆-111827?style=for-the-badge" alt="Achievements"/></a>
+  <a href="#achievements--competitive-programming"><img src="https://img.shields.io/badge/Achievements-🏆-111827?style=for-the-badge" alt="Achievements"/></a>
 </p>
 
 ---
 
 ## About Me
-- 🎓 Bachelor of Technology — Electronics & Communication Engineering (MNNIT, Prayagraj)  
-- 📍 Location: Prayagraj, India  
-- 🎯 Role: Full Stack Developer & AI Engineer — building production-ready web apps & LLM agent systems  
-- 🧭 Interests: AI Agents, LangGraph, LangChain, MCP, RAG, System Design, Distributed Systems, Backend Engineering  
-- 📈 Quick facts: CGPA 8.25 • Expected Graduation: 2027 • Competitive programming enthusiast
+- 🎓 **Bachelor of Technology** — Electronics & Communication Engineering (MNNIT, Prayagraj)  
+- 📍 **Location:** Prayagraj, India  
+- 🎯 **Role:** Full Stack Developer & AI Engineer — building production-ready web apps & LLM agent systems  
+- 🧭 **Interests:** AI Agents, LangGraph, LangChain, MCP, RAG, System Design, Distributed Systems, Backend Engineering  
+- 📈 **Quick facts:** CGPA 8.25 • Expected Graduation: 2027 • Competitive programming enthusiast
 
 <details>
-  <summary>Short bio (expand)</summary>
-
-  I build scalable web applications and intelligent agent-driven systems. I like working on backend architectures, retrieval‑augmented generation, and integrating LLMs with real-time apps. I prefer small, focused paragraphs and measurable results.
-
+  <summary><strong>Short bio (expand)</strong></summary>
+  <br/>
+  I build scalable web applications and intelligent agent-driven systems. I like working on backend architectures, retrieval-augmented generation, and integrating LLMs with real-time apps. I prefer small, focused paragraphs and measurable results.
 </details>
 
 ---
 
 ## Tech Stack
+
 <p>
   <!-- Languages -->
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/> 
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/> 
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
 </p>
 
 <p>
   <!-- Frontend -->
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Shadcn_UI-111827?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Framer_Motion-05A081?style=flat-square"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Shadcn_UI-111827?style=flat-square" alt="Shadcn UI"/>
+  <img src="https://img.shields.io/badge/Framer_Motion-05A081?style=flat-square" alt="Framer Motion"/>
 </p>
 
 <p>
   <!-- Backend -->
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JWT-111827?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white" alt="Socket.io"/>
+  <img src="https://img.shields.io/badge/JWT-111827?style=flat-square" alt="JWT"/>
 </p>
 
 <p>
   <!-- Databases -->
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-D01616?style=flat-square&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Atlas_Vector_Search-111827?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Redis-D01616?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Atlas_Vector_Search-111827?style=flat-square" alt="Atlas Vector Search"/>
 </p>
 
 <p>
   <!-- AI -->
-  <img src="https://img.shields.io/badge/Gemini-0f172a?style=flat-square"/>
-  <img src="https://img.shields.io/badge/LangChain-7b3fe4?style=flat-square"/>
-  <img src="https://img.shields.io/badge/LangGraph-0ea5a6?style=flat-square"/>
-  <img src="https://img.shields.io/badge/MCP-6b7280?style=flat-square"/>
-  <img src="https://img.shields.io/badge/RAG-111827?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Gemini-0f172a?style=flat-square" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/LangChain-7b3fe4?style=flat-square" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-0ea5a6?style=flat-square" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/MCP-6b7280?style=flat-square" alt="MCP"/>
+  <img src="https://img.shields.io/badge/RAG-111827?style=flat-square" alt="RAG"/>
 </p>
 
 <p>
   <!-- Cloud & Tools -->
-  <img src="https://img.shields.io/badge/Google_APIs-4285F4?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Cloudinary-17325C?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square"/>
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Google_APIs-4285F4?style=flat-square" alt="Google APIs"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square" alt="Twilio"/>
+  <img src="https://img.shields.io/badge/Cloudinary-17325C?style=flat-square" alt="Cloudinary"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/VSCode-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VSCode"/>
 </p>
 
 ---
 
 ## Featured Projects
-High-impact, recruiter-friendly summaries — click or explore source code in the Projects section.
 
 ### ⭐ TravelTea (Flagship)
 AI-powered travel planner — MERN + LangGraph agents + MCP orchestration + Gemini
@@ -163,11 +151,12 @@ Civic issue reporting platform — MERN, real-time maps & moderation tools
 ---
 
 <details>
-  <summary><strong>More projects</strong> (expand)</summary>
-
-  - KhanaKart — Food ordering platform with Stripe payments & admin dashboard.  
-  - Small tools & demo apps: authentication flows, RAG prototypes, WebSocket demos.
-
+  <summary><strong>More projects (expand)</strong></summary>
+  <br/>
+  <ul>
+    <li><strong>KhanaKart:</strong> Food ordering platform with Stripe payments & admin dashboard.</li>
+    <li><strong>Small tools & demo apps:</strong> Authentication flows, RAG prototypes, WebSocket demos.</li>
+  </ul>
 </details>
 
 ---
@@ -196,7 +185,6 @@ Civic issue reporting platform — MERN, real-time maps & moderation tools
 
 ## Socials & Contact
 <p>
-  <!-- placeholders; replace # with actual links -->
   <a href="#" title="GitHub"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="#" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="#" title="LeetCode"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
@@ -220,14 +208,14 @@ Civic issue reporting platform — MERN, real-time maps & moderation tools
 
 <p align="center">
   <!-- Activity graph -->
-  <img src="https://activity-graph.herokuapp.com/graph?username=krishnaverma06&theme=react-dark&area=true" width="740" alt="Activity Graph" />
+  <img src="https://activity-graph.herokuapp.com/graph?username=krishnaverma06&theme=react-dark&area=true" width="100%" alt="Activity Graph" />
 </p>
 
 <p align="center">
-  <!-- Contribution snake (placeholder / action required) -->
+  <!-- Contribution snake placeholder -->
   <img src="https://img.shields.io/badge/Contribution-Snake-0ea5a6?style=for-the-badge" alt="Contribution Snake" />
   <br/>
-  <em>Snake animation placeholder — to enable, add a GitHub Action (eg. Platane/snk) to generate <code>snake.svg</code> in this repo.</em>
+  <em>Snake animation placeholder — to enable, add a GitHub Action (e.g., Platane/snk) to generate <code>snake.svg</code> in this repo.</em>
 </p>
 
 <p align="center">
@@ -237,23 +225,24 @@ Civic issue reporting platform — MERN, real-time maps & moderation tools
 
 ---
 
-## Recruiter-friendly summary
-- Looking for: internships / roles in backend systems, AI infra, LLM integrations.  
-- Best fit: backend + LLM agent projects, RAG systems, production-ready APIs, real-time platforms.  
-- Quick wins: can prototype end-to-end MERN + vector-search + agent integrations within weeks.
+## Recruiter-Friendly Summary
+- **Looking for:** Internships / roles in backend systems, AI infra, LLM integrations.  
+- **Best fit:** Backend + LLM agent projects, RAG systems, production-ready APIs, real-time platforms.  
+- **Quick wins:** Can prototype end-to-end MERN + vector-search + agent integrations rapidly.
 
 <details>
-  <summary>Resume & Contact (expand)</summary>
-
-  - Resume: [Upload a PDF to the repo and link here]  
-  - Email: your-email@example.com  
-  - LinkedIn: https://www.linkedin.com/in/your-profile
-
+  <summary><strong>Resume & Contact (expand)</strong></summary>
+  <br/>
+  <ul>
+    <li><strong>Resume:</strong> <a href="#">Upload a PDF to the repo and link here</a></li>
+    <li><strong>Email:</strong> your-email@example.com</li>
+    <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/your-profile">linkedin.com/in/your-profile</a></li>
+  </ul>
 </details>
 
 ---
 
-## How to collaborate
+## How to Collaborate
 - ⭐ Star & fork projects you like  
 - 🐛 Open issues for bugs or ideas  
 - ✨ Send PRs for features & improvements  
@@ -261,6 +250,6 @@ Civic issue reporting platform — MERN, real-time maps & moderation tools
 
 ---
 
-<p align="center" style="margin-top:18px; color:#94a3b8; font-size:12px">
-  Designed with ❤️ • Dark glassmorphism theme • Built for recruiters & collaborators
+<p align="center">
+  Designed with ❤️ • Dark theme • Built for recruiters & collaborators
 </p>
