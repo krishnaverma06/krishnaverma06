@@ -1,255 +1,180 @@
-<!--
-  Krishna Verma — Premium GitHub Profile README
-  Dark theme • Glassmorphism feel • Recruiter-friendly • Responsive
--->
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=26&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=80&lines=Hi%2C+I'm+Krishna+Verma.;Full+Stack+Engineer+%26+AI+Developer.;Building+Scalable+Distributed+Systems.;Competitive+Programmer.;ECE+%40+MNNIT+Prayagraj." alt="Typing Banner" />
 
 <p align="center">
-  <!-- Animated typing banner -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=2000&color=FFFFFF&center=true&width=900&height=60&lines=Hi+there!+I'm+Krishna+Verma;Full+Stack+Developer+%26+AI+Engineer;B.Tech+ECE+@+MNNIT+Prayagraj" alt="Typing SVG" />
+  <em>Engineering the intersection of robust backend architectures and intelligent AI systems.</em>
 </p>
 
-<!-- Top summary section -->
-<div align="center">
-  <table border="0">
-    <tr>
-      <td valign="top" width="50%">
-        <h1>Krishna Verma <span>•</span></h1>
-        <p>
-          <strong>B.Tech (ECE) @ MNNIT Prayagraj</strong><br/>
-          Full Stack Developer & AI Engineer • CGPA: 8.25 • Expected 2027
-        </p>
-        <p>
-          Passionate about scalable web systems, LLM agents, RAG pipelines, backend engineering, and competitive programming.
-        </p>
-        <p>
-          <a href="#"><img src="https://img.shields.io/badge/📬-Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-          <a href="#"><img src="https://img.shields.io/badge/🔗-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-          <a href="#"><img src="https://img.shields.io/badge/🐙-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-          <a href="#"><img src="https://img.shields.io/badge/🧠-LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-        </p>
-      </td>
-      <td valign="top" align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=krishnaverma06&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" width="100%"/>
-        <br/><br/>
-        <img src="https://github-profile-trophy.vercel.app/?username=krishnaverma06&theme=onedark&row=1&column=4" alt="Trophies" width="100%"/>
-      </td>
-    </tr>
-  </table>
+<p align="center">
+  <img src="https://img.shields.io/badge/📍_Location-Prayagraj,_India-171717?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/💼_Role-Software_Engineer-171717?style=for-the-badge" alt="Role" />
+  <img src="https://img.shields.io/badge/🎓_Education-MNNIT-171717?style=for-the-badge" alt="Education" />
+</p>
+
+<br/>
+
+<!-- Navigation -->
+<a href="#-about-me"><kbd> About </kbd></a> 
+<a href="#-tech-stack"><kbd> Tech Stack </kbd></a> 
+<a href="#-featured-projects"><kbd> Projects </kbd></a> 
+<a href="#-competitive-programming"><kbd> Achievements </kbd></a> 
+<a href="#-timeline"><kbd> Experience </kbd></a> 
+<a href="#-contact"><kbd> Contact </kbd></a>
+
+<br/><br/>
+
 </div>
 
-<!-- Quick navigation -->
-<p align="center">
-  <a href="#about-me"><img src="https://img.shields.io/badge/About-Me-111827?style=for-the-badge&logo=readthedocs&logoColor=white" alt="About" /></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech-Stack-0ea5a6?style=for-the-badge&logo=devicon&logoColor=white" alt="Tech"/></a>
-  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-⭐-111827?style=for-the-badge" alt="Projects"/></a>
-  <a href="#achievements--competitive-programming"><img src="https://img.shields.io/badge/Achievements-🏆-111827?style=for-the-badge" alt="Achievements"/></a>
-</p>
+## ✦ About Me
+
+I am a software engineer specializing in **Backend Engineering**, **AI Systems**, and **Distributed Systems**. Currently pursuing my B.Tech in Electronics & Communication Engineering at MNNIT Prayagraj, I build scalable web applications and intelligent agent-driven architectures. 
+
+Beyond development, I am an active competitive programmer who thrives on algorithmic challenges and data structures. I believe in writing clean, efficient code and building systems that perform flawlessly under scale.
 
 ---
 
-## About Me
-- 🎓 **Bachelor of Technology** — Electronics & Communication Engineering (MNNIT, Prayagraj)  
-- 📍 **Location:** Prayagraj, India  
-- 🎯 **Role:** Full Stack Developer & AI Engineer — building production-ready web apps & LLM agent systems  
-- 🧭 **Interests:** AI Agents, LangGraph, LangChain, MCP, RAG, System Design, Distributed Systems, Backend Engineering  
-- 📈 **Quick facts:** CGPA 8.25 • Expected Graduation: 2027 • Competitive programming enthusiast
+## ✦ Tech Stack
+
+<table width="100%" style="border: none;">
+  <tr>
+    <td width="15%" align="right"><b>Languages</b></td>
+    <td width="85%"><img src="https://skillicons.dev/icons?i=cpp,py,js,ts&theme=dark" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,tailwind,html,css,vite&theme=dark" alt="Frontend" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,graphql&theme=dark" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql,redis,postgres&theme=dark" alt="Databases" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Cloud & DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=gcp,firebase,docker,linux,nginx&theme=dark" alt="Cloud" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>AI</b></td>
+    <td><img src="https://img.shields.io/badge/LangGraph-171717?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/LangChain-171717?style=for-the-badge&logo=chainlink&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-171717?style=for-the-badge&logo=probot&logoColor=white" /> <img src="https://img.shields.io/badge/MCP-171717?style=for-the-badge&logo=google&logoColor=white" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" alt="Tools" /></td>
+  </tr>
+</table>
+
+---
+
+## ✦ Featured Projects
+
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <h3>🌍 TravelTea <img src="https://img.shields.io/badge/Flagship-FFD700?style=flat-square&logoColor=black" /></h3>
+      <p><b>AI-powered travel planner orchestrated by multi-agent pipelines.</b></p>
+      <ul>
+        <li><b>Features:</b> Multi-agent itinerary creation, semantic search, interactive maps, secure JWT authentication.</li>
+        <li><b>Tech Stack:</b> MERN, LangGraph Agents, MCP Orchestration, Gemini, MongoDB Atlas Vector Search, RAG, Redis, Socket.IO, Google Places, SerpAPI.</li>
+      </ul>
+      <a href="https://github.com/krishnaverma06/TravelTea"><img src="https://img.shields.io/badge/View_Source-171717?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <a href="https://traveltea.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚕️ MedKnock</h3>
+      <p><b>Healthcare assistant for medication scheduling & insights.</b></p>
+      <ul>
+        <li><b>Features:</b> Prescription OCR, AI health insights, price comparisons, Google Calendar sync.</li>
+        <li><b>Tech Stack:</b> Twilio WhatsApp API, Firebase Push Notifications, AI Vision Models.</li>
+      </ul>
+      <a href="https://github.com/krishnaverma06/MedKnock"><img src="https://img.shields.io/badge/View_Source-171717?style=for-the-badge&logo=github&logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚨 Report-It</h3>
+      <p><b>Real-time civic issue reporting platform.</b></p>
+      <ul>
+        <li><b>Features:</b> Live Leaflet maps, moderation tools, Gemini-powered assistant.</li>
+        <li><b>Tech Stack:</b> MERN, Socket.IO, Passport OAuth, RBAC, Cloudinary.</li>
+      </ul>
+      <a href="https://github.com/krishnaverma06/Report-It"><img src="https://img.shields.io/badge/View_Source-171717?style=for-the-badge&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+</table>
 
 <details>
-  <summary><strong>Short bio (expand)</strong></summary>
-  <br/>
-  I build scalable web applications and intelligent agent-driven systems. I like working on backend architectures, retrieval-augmented generation, and integrating LLMs with real-time apps. I prefer small, focused paragraphs and measurable results.
-</details>
-
----
-
-## Tech Stack
-
-<p>
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/> 
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-</p>
-
-<p>
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/Shadcn_UI-111827?style=flat-square" alt="Shadcn UI"/>
-  <img src="https://img.shields.io/badge/Framer_Motion-05A081?style=flat-square" alt="Framer Motion"/>
-</p>
-
-<p>
-  <!-- Backend -->
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white" alt="Socket.io"/>
-  <img src="https://img.shields.io/badge/JWT-111827?style=flat-square" alt="JWT"/>
-</p>
-
-<p>
-  <!-- Databases -->
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Redis-D01616?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/Atlas_Vector_Search-111827?style=flat-square" alt="Atlas Vector Search"/>
-</p>
-
-<p>
-  <!-- AI -->
-  <img src="https://img.shields.io/badge/Gemini-0f172a?style=flat-square" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/LangChain-7b3fe4?style=flat-square" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/LangGraph-0ea5a6?style=flat-square" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/MCP-6b7280?style=flat-square" alt="MCP"/>
-  <img src="https://img.shields.io/badge/RAG-111827?style=flat-square" alt="RAG"/>
-</p>
-
-<p>
-  <!-- Cloud & Tools -->
-  <img src="https://img.shields.io/badge/Google_APIs-4285F4?style=flat-square" alt="Google APIs"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square" alt="Twilio"/>
-  <img src="https://img.shields.io/badge/Cloudinary-17325C?style=flat-square" alt="Cloudinary"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VSCode"/>
-</p>
-
----
-
-## Featured Projects
-
-### ⭐ TravelTea (Flagship)
-AI-powered travel planner — MERN + LangGraph agents + MCP orchestration + Gemini
-- Multi-agent pipeline for itinerary creation
-- MongoDB Atlas Vector Search, RAG, Semantic Search
-- Redis caching & Socket.IO streaming
-- Google Places, SerpAPI, interactive maps, JWT auth
-
-[Live Demo →](#) • [Source →](#)
-
----
-
-### MedKnock
-Healthcare assistant for medication scheduling & AI health insights
-- Twilio WhatsApp reminders, Firebase push
-- OCR for prescriptions, Google Calendar sync
-- AI reports & price comparisons
-
-[Source →](#)
-
----
-
-### Report‑It
-Civic issue reporting platform — MERN, real-time maps & moderation tools
-- Leaflet maps, Socket.IO real-time updates
-- Passport OAuth, RBAC, Cloudinary media
-- Gemini-powered complaint assistant
-
-[Source →](#)
-
----
-
-<details>
-  <summary><strong>More projects (expand)</strong></summary>
+  <summary><b>📂 View More Projects</b></summary>
   <br/>
   <ul>
-    <li><strong>KhanaKart:</strong> Food ordering platform with Stripe payments & admin dashboard.</li>
-    <li><strong>Small tools & demo apps:</strong> Authentication flows, RAG prototypes, WebSocket demos.</li>
+    <li><b>KhanaKart:</b> E-commerce food ordering platform featuring Stripe payment integration and a comprehensive admin dashboard.</li>
+    <li><b>Architecture Prototypes:</b> Various implementations of authentication flows, RAG pipelines, and WebSocket demonstrations for real-time collaboration.</li>
   </ul>
 </details>
 
 ---
 
-## Achievements & Competitive Programming
-- 🏆 Global Rank 918 — LeetCode Biweekly Contest 164 (≈34k participants)  
-- 🏆 Global Rank 1281 — LeetCode Biweekly Contest 139 (≈36k participants)  
-- 🧠 700+ DSA problems solved  
-- 🥇 Rank 28 at CodeStart 8.0 (350+ participants)
+## ✦ Competitive Programming
+
+<table width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/LeetCode-Knight-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Knight" />
+      <br/><br/>
+      <b>Global Rank 918</b> — Biweekly Contest 164 (≈34k participants)<br/>
+      <b>Global Rank 1281</b> — Biweekly Contest 139 (≈36k participants)<br/>
+      <i>700+ DSA Problems Solved</i>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/Codeforces-Pupil-2F74C0?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Pupil" />
+      <br/><br/>
+      <b>Rank 28</b> — CodeStart 8.0 (350+ Participants)<br/>
+      <i>Consistent Contest Performer</i><br/>
+      <i>Advanced Algorithmic Problem Solving</i>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Learning Roadmap
-- Advanced AI Agents (LangGraph & LangChain)  
-- Model Context Protocol (MCP) & RAG systems  
-- Distributed system design & scalable backend architecture  
-- Real-time collaborative applications and production LLM ops
+## ✦ Timeline
+
+> **2026** — Expanding into AI infrastructure; building TravelTea, AI Agents, and mastering LangGraph ecosystems.  
+> **2025** — Focused on production-grade applications; engineered and shipped Report-It and MedKnock.  
+> **2024** — Deep dive into Data Structures & Algorithms; scaled Competitive Programming metrics (Knight & Pupil).  
+> **2023** — Began my journey at MNNIT Prayagraj (B.Tech in Electronics & Communication Engineering).  
 
 ---
 
-## Positions & Extracurriculars
-- Member — Cricket Club, MNNIT  
-- Volunteer — Puja Committee, MNNIT
+## ✦ Current Focus
+
+- 🏗️ **Currently Building:** Multi-agent orchestrations using LangGraph and scalable microservices.
+- 📚 **Learning:** Advanced Context Protocol (MCP), distributed system design patterns, and LLM ops.
+- 🤝 **Open to Collaborate:** Backend systems, AI infra projects, real-time collaboration tools, and hackathons.
+- 🗺️ **Roadmap:** Mastering real-time backend architecture and securing roles in high-impact engineering teams.
 
 ---
 
-## Socials & Contact
-<p>
-  <a href="#" title="GitHub"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="#" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="#" title="LeetCode"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <a href="#" title="Codeforces"><img src="https://img.shields.io/badge/Codeforces-2F74C0?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
-  <a href="#" title="Twitter/X"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
-  <a href="#" title="Email"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
-
-> Tip: Replace placeholders with real URLs to surface your contact info to recruiters.
-
----
-
-## GitHub Widgets & Activity
-<p align="center">
-  <!-- Streak -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnaverma06&theme=dark&hide_border=true" alt="GitHub Streak" />
-  &nbsp;
-  <!-- Top languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnaverma06&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
-</p>
+## ✦ Contact
 
 <p align="center">
-  <!-- Activity graph -->
-  <img src="https://activity-graph.herokuapp.com/graph?username=krishnaverma06&theme=react-dark&area=true" width="100%" alt="Activity Graph" />
-</p>
-
-<p align="center">
-  <!-- Contribution snake placeholder -->
-  <img src="https://img.shields.io/badge/Contribution-Snake-0ea5a6?style=for-the-badge" alt="Contribution Snake" />
-  <br/>
-  <em>Snake animation placeholder — to enable, add a GitHub Action (e.g., Platane/snk) to generate <code>snake.svg</code> in this repo.</em>
-</p>
-
-<p align="center">
-  <!-- Visitor counter -->
-  <img src="https://komarev.com/ghpvc/?username=krishnaverma06&color=0e7490" alt="Visitor Count" />
+  <a href="https://github.com/krishnaverma06"><img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/krishnaverma06"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/krishnaverma06"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://codeforces.com/profile/krishnaverma06"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="mailto:krishnaverma@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://krishnaverma.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ---
 
-## Recruiter-Friendly Summary
-- **Looking for:** Internships / roles in backend systems, AI infra, LLM integrations.  
-- **Best fit:** Backend + LLM agent projects, RAG systems, production-ready APIs, real-time platforms.  
-- **Quick wins:** Can prototype end-to-end MERN + vector-search + agent integrations rapidly.
-
-<details>
-  <summary><strong>Resume & Contact (expand)</strong></summary>
-  <br/>
-  <ul>
-    <li><strong>Resume:</strong> <a href="#">Upload a PDF to the repo and link here</a></li>
-    <li><strong>Email:</strong> your-email@example.com</li>
-    <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/your-profile">linkedin.com/in/your-profile</a></li>
-  </ul>
-</details>
-
----
-
-## How to Collaborate
-- ⭐ Star & fork projects you like  
-- 🐛 Open issues for bugs or ideas  
-- ✨ Send PRs for features & improvements  
-- 💬 Contact via LinkedIn / Email for internships or full-time opportunities
-
----
-
-<p align="center">
-  Designed with ❤️ • Dark theme • Built for recruiters & collaborators
-</p>
+<div align="center">
+  <p><em>"Simplicity is the soul of efficiency."</em></p>
+  <img src="https://komarev.com/ghpvc/?username=krishnaverma06&label=Profile%20Views&color=171717&style=for-the-badge" alt="Visitor Count" />
+</div>
